@@ -27,15 +27,15 @@ A mod-aware single-player save editor with backups, validation, encrypted-save s
 
 [Repository](https://github.com/flathack/FLAtlas---Save-Game-Editor) · [Download v0.9.3](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/tag/v0.9.3) · [ModDB mirror](https://www.moddb.com/games/freelancer/downloads/flatlas-savegame-editor)
 
-### <img src="assets/flatlas_v2.png" width="24" height="24" align="center" alt="" /> FLAtlas V2
+### <img src="assets/flatlas_v2.png" width="24" height="24" align="center" alt="" /> FLAtlas
 
-A native visual editor for Freelancer universes and systems. Inspect bases, trade lanes, jump connections, and layouts across vanilla and modded installations.
+A Windows and Linux visual editor for Freelancer universes and systems. Search with live suggestions, jump directly to objects and IDS usages, and edit systems, bases, INI files and resources with 2D/3D previews.
 
 <p align="center">
-  <img alt="FLAtlas V2 universe editor preview" src="assets/flatlas_v083_screenshot.jpg">
+  <img alt="FLAtlas universe editor preview" src="assets/flatlas_v083_screenshot.jpg">
 </p>
 
-[Repository](https://github.com/flathack/FLAtlas-V2) · [Download v0.8.8](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.8.8)
+[Repository](https://github.com/flathack/FLAtlas-V2) · [Download v0.9.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.9.0)
 
 ### <img src="assets/launcher.png" width="24" height="24" align="center" alt="" /> FLAtlas Launcher
 
