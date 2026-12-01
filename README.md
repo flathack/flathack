@@ -1,7 +1,7 @@
 <h1 align="center">flathack</h1>
 
 <p align="center">
-  Freelancer modding tools, a savegame editor, multiplayer server software, and a Godot port of the original engine.
+  Tools for editing Freelancer mods and saves, running multiplayer servers, and playing translated mods. Freelancer: Open Skies brings the original game data into Godot.
 </p>
 
 ## FLAtlas V2
@@ -28,15 +28,23 @@ The first stable release adds an Expert tab for plain-text save editing and a Tr
 
 Host dedicated Freelancer multiplayer servers and manage them from one browser console. Run multiple instances with separate mod installations, ports, and accounts. See players on a live map, manage accounts and character backups, and configure gameplay rules such as bounties, duels, and races.
 
-**Windows** · [Download](https://github.com/flathack/FLAtlas-FL-Server/releases/latest) · [Project repository](https://github.com/flathack/FLAtlas-FL-Server) · [Setup guide](https://github.com/flathack/FLAtlas-FL-Server/wiki/Installation)
+**v0.3.0** · [Windows x86](https://github.com/flathack/FLAtlas-FL-Server/releases/download/v0.3.0/FLAtlas-Server-v0.3.0-win-x86.zip) · [Linux with Wine](https://github.com/flathack/FLAtlas-FL-Server/releases/download/v0.3.0/FLAtlas-Server-v0.3.0-linux-x86.tar.gz) · [Release notes and checksums](https://github.com/flathack/FLAtlas-FL-Server/releases/tag/v0.3.0) · [Project repository](https://github.com/flathack/FLAtlas-FL-Server) · [Setup guide](https://github.com/flathack/FLAtlas-FL-Server/wiki/Installation)
 
 ![FLAtlas Server web console showing server status and online players](https://github.com/flathack/FLAtlas-FL-Server/wiki/images/overview.png)
+
+## FLRocket
+
+A Windows launcher for playing Freelancer mods in translation. Choose a language pack for Crossfire or Reforged and start a single-player session. FLRocket downloads the pack on first use.
+
+**v0.6.7** · [Windows installer](https://github.com/flathack/FLRocket/releases/download/v0.6.7/FLRocket-v0.6.7-setup.exe) · [Portable ZIP](https://github.com/flathack/FLRocket/releases/download/v0.6.7/FLRocket-v0.6.7-portable.zip) · [Release notes and checksums](https://github.com/flathack/FLRocket/releases/tag/v0.6.7) · [Project repository](https://github.com/flathack/FLRocket)
 
 ## Freelancer: Open Skies
 
 A port of the 2003 Freelancer engine to Godot 4 and C#. Open Skies uses the original game data from your Freelancer installation, including ships, systems, and missions.
 
-**In development** · [Project repository](https://github.com/flathack/Freelancer-Open-Skies)
+The preview supports importing original saves, repairing individual ship parts, and following a formation through trade lanes. It requires your own Freelancer installation and FFmpeg on your PATH.
+
+**v0.10.0 preview** · [Windows x64](https://github.com/flathack/Freelancer-Open-Skies/releases/download/v0.10.0/FreelancerOpenSkies-v0.10.0-windows-x86_64.zip) · [Linux x64](https://github.com/flathack/Freelancer-Open-Skies/releases/download/v0.10.0/FreelancerOpenSkies-v0.10.0-linux-x86_64.zip) · [Release notes and checksums](https://github.com/flathack/Freelancer-Open-Skies/releases/tag/v0.10.0) · [Project roadmap](https://github.com/flathack/Freelancer-Open-Skies#port-progress)
 
 ---
 
