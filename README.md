@@ -8,7 +8,9 @@
 
 A visual editor for Freelancer mods. Edit systems, bases, trade lanes, and jump connections with interactive 2D and 3D views. Search game data and edit INI files, resource strings, and infocards from the same workspace.
 
-**Windows x64 and Omarchy/Arch Linux x64** · [Download](https://github.com/flathack/FLAtlas-V2/releases/latest) · [Project repository](https://github.com/flathack/FLAtlas-V2)
+Version 0.10.0 adds system blueprints, a timeline for main menu scenes, and a voice browser for factions, bases, and NPCs.
+
+**v0.10.0 Beta** · [Windows x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.10.0/FLAtlas-V2-v0.10.0-win-x64.zip) · [Release notes and checksum](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.10.0) · [Linux x64 (v0.9.0)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.9.0/FLAtlas-V2-v0.9.0-linux-x64.zip) · [Project repository](https://github.com/flathack/FLAtlas-V2)
 
 ![FLAtlas V2 universe editor showing the Crossfire mod's system map](assets/flatlas_v083_screenshot.jpg)
 
